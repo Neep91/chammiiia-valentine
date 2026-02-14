@@ -396,9 +396,13 @@
     function openCelebrate(which){
       overlay.style.display = 'block';
       celebrate.style.display = 'block';
-      celebrateText.textContent = which === 'abs'
-        ? 'OMGGG 😍😍 I’m the happiest!! Let’s plan a cute date ASAP 💞'
-        : 'Yayyy!! 🥰 You just made my whole day. I’m so happy 💖';
+      celebrateText.innerHTML = which === 'abs'
+  ? `OMGGG 😍😍 I’m the happiest!! 💞<br>
+     Chalo abhi apna ek nangu pangu photo bhejo 😜<br>
+     Jk lol!!`
+  : `Best answer ever. I’m sooo happy!! 💞<br>
+     Chalo abhi apna ek nangu pangu photo bhejo 😜<br>
+     Jk lol!!`;
       happyYou.classList.add('run');
       startConfetti();
     }
